@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vmnit\\Desktop\\Cpp_next_lvl\\fmt_lib_tesr\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7860252-FA40-4B01-92F8-DBC2679CD0D5}|fmt_lib_tesr.vcxproj|C:\\Users\\vmnit\\Desktop\\Cpp_next_lvl\\fmt_lib_tesr\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F7860252-FA40-4B01-92F8-DBC2679CD0D5}|fmt_lib_tesr.vcxproj|solutionrelative:Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "C:\\Users\\vmnit\\Desktop\\Cpp_next_lvl\\fmt_lib_tesr\\Source.cpp",
+              "RelativeDocumentMoniker": "Source.cpp",
+              "ToolTip": "C:\\Users\\vmnit\\Desktop\\Cpp_next_lvl\\fmt_lib_tesr\\Source.cpp",
+              "RelativeToolTip": "Source.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-25T08:45:37.68Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

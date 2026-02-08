@@ -1,0 +1,4 @@
+﻿  Source.cpp
+C:\vcpkg\installed\x64-windows\include\fmt\base.h(463,28): error C2338: static_assert failed: 'Unicode support requires compiling with /utf-8'
+  (compiling source file 'Source.cpp')
+  

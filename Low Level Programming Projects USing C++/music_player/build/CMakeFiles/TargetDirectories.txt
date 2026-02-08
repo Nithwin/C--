@@ -1,0 +1,9 @@
+C:/Users/vmnit/OneDrive/Desktop/music_player/build/CMakeFiles/music_player.dir
+C:/Users/vmnit/OneDrive/Desktop/music_player/build/CMakeFiles/edit_cache.dir
+C:/Users/vmnit/OneDrive/Desktop/music_player/build/CMakeFiles/rebuild_cache.dir
+C:/Users/vmnit/OneDrive/Desktop/music_player/build/CMakeFiles/list_install_components.dir
+C:/Users/vmnit/OneDrive/Desktop/music_player/build/CMakeFiles/install.dir
+C:/Users/vmnit/OneDrive/Desktop/music_player/build/CMakeFiles/install/local.dir
+C:/Users/vmnit/OneDrive/Desktop/music_player/build/CMakeFiles/install/strip.dir
+C:/Users/vmnit/OneDrive/Desktop/music_player/build/CMakeFiles/music_player_autogen_timestamp_deps.dir
+C:/Users/vmnit/OneDrive/Desktop/music_player/build/CMakeFiles/music_player_autogen.dir

@@ -1,0 +1,1 @@
+insertAtBegin(head,4);

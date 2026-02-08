@@ -1,0 +1,29 @@
+#include <iostream>
+#include <unordered_map>
+#include <vector>
+using namespace std;
+
+int main() {
+    // Adjacency list with city names and distances
+    unordered_map<string, vector<pair<string, int>>> graph;
+
+    // Adding weighted edges (undirected)
+    graph["Chennai"].push_back({"Salem", 340});
+    graph["Salem"].push_back({"Chennai", 340});
+
+    graph["Salem"].push_back({"Coimbatore", 160});
+    graph["Coimbatore"].push_back({"Salem", 160});
+
+    graph["Chennai"].push_back({"Coimbatore", 500});
+    graph["Coimbatore"].push_back({"Chennai", 500});
+
+    // Print graph
+    for (auto& city : graph) {
+        cout << city.first << " connects to:\n";
+        for (auto& neighbor : city.second) {
+            cout << "  -> " << neighbor.first << " (" << neighbor.second << " km)" << endl;
+        }
+    }
+
+    return 0;
+}

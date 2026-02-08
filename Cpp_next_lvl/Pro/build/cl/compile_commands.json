@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/vmnit/Desktop/Cpp_next_lvl/Pro/build/cl",
+  "command": "C:\\PROGRA~2\\MICROS~2\\2022\\BUILDT~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -external:IC:\\Users\\vmnit\\Desktop\\Cpp_next_lvl\\Pro\\build\\cl\\vcpkg_installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++latest -MDd -Zi /utf-8 @CMakeFiles\\Pro.dir\\Debug\\main.cpp.obj.modmap /FoCMakeFiles\\Pro.dir\\Debug\\main.cpp.obj /FdCMakeFiles\\Pro.dir\\Debug\\ /FS -c C:\\Users\\vmnit\\Desktop\\Cpp_next_lvl\\Pro\\main.cpp",
+  "file": "C:/Users/vmnit/Desktop/Cpp_next_lvl/Pro/main.cpp",
+  "output": "C:/Users/vmnit/Desktop/Cpp_next_lvl/Pro/build/cl/CMakeFiles/Pro.dir/Debug/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/vmnit/Desktop/Cpp_next_lvl/Pro/build/cl",
+  "command": "C:\\PROGRA~2\\MICROS~2\\2022\\BUILDT~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -external:IC:\\Users\\vmnit\\Desktop\\Cpp_next_lvl\\Pro\\build\\cl\\vcpkg_installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++latest -MD /utf-8 @CMakeFiles\\Pro.dir\\Release\\main.cpp.obj.modmap /FoCMakeFiles\\Pro.dir\\Release\\main.cpp.obj /FdCMakeFiles\\Pro.dir\\Release\\ /FS -c C:\\Users\\vmnit\\Desktop\\Cpp_next_lvl\\Pro\\main.cpp",
+  "file": "C:/Users/vmnit/Desktop/Cpp_next_lvl/Pro/main.cpp",
+  "output": "C:/Users/vmnit/Desktop/Cpp_next_lvl/Pro/build/cl/CMakeFiles/Pro.dir/Release/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/vmnit/Desktop/Cpp_next_lvl/Pro/build/cl",
+  "command": "C:\\PROGRA~2\\MICROS~2\\2022\\BUILDT~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -external:IC:\\Users\\vmnit\\Desktop\\Cpp_next_lvl\\Pro\\build\\cl\\vcpkg_installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob1 /DNDEBUG -std:c++latest -MD -Zi /utf-8 @CMakeFiles\\Pro.dir\\RelWithDebInfo\\main.cpp.obj.modmap /FoCMakeFiles\\Pro.dir\\RelWithDebInfo\\main.cpp.obj /FdCMakeFiles\\Pro.dir\\RelWithDebInfo\\ /FS -c C:\\Users\\vmnit\\Desktop\\Cpp_next_lvl\\Pro\\main.cpp",
+  "file": "C:/Users/vmnit/Desktop/Cpp_next_lvl/Pro/main.cpp",
+  "output": "C:/Users/vmnit/Desktop/Cpp_next_lvl/Pro/build/cl/CMakeFiles/Pro.dir/RelWithDebInfo/main.cpp.obj"
+}
+]

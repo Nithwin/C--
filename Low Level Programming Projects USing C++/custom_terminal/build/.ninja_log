@@ -1,0 +1,19 @@
+# ninja log v6
+28	148	7768882429250953	custom_terminal_autogen/timestamp	a021ba92448fabb8
+28	148	7768882429250953	custom_terminal_autogen/mocs_compilation.cpp	a021ba92448fabb8
+28	148	7768882429250953	C:/Users/vmnit/Desktop/custom_terminal/build/custom_terminal_autogen/timestamp	a021ba92448fabb8
+657	3963	7768881470092633	CMakeFiles/custom_terminal.dir/custom_terminal_autogen/mocs_compilation.cpp.obj	899ec92b1fe8d830
+2307	2514	7768882452035183	custom_terminal.exe	70a61b2950f4d79a
+28	148	7768882429250953	C:/Users/vmnit/Desktop/custom_terminal/build/custom_terminal_autogen/mocs_compilation.cpp	a021ba92448fabb8
+149	2307	7768882430456387	CMakeFiles/custom_terminal.dir/mainwindow.cpp.obj	2b82378b5c6ac913
+661	3903	7768881470133132	CMakeFiles/custom_terminal.dir/main.cpp.obj	61a0fecaa2010caa
+17	148	7768883308057927	custom_terminal_autogen/timestamp	a021ba92448fabb8
+17	148	7768883308057927	custom_terminal_autogen/mocs_compilation.cpp	a021ba92448fabb8
+17	148	7768883308057927	C:/Users/vmnit/Desktop/custom_terminal/build/custom_terminal_autogen/timestamp	a021ba92448fabb8
+17	148	7768883308057927	C:/Users/vmnit/Desktop/custom_terminal/build/custom_terminal_autogen/mocs_compilation.cpp	a021ba92448fabb8
+149	2495	7768883309375530	CMakeFiles/custom_terminal.dir/mainwindow.cpp.obj	2b82378b5c6ac913
+2496	2685	7768883332829609	custom_terminal.exe	70a61b2950f4d79a
+52	208	7768883985744120	custom_terminal_autogen/timestamp	a021ba92448fabb8
+52	208	7768883985744120	custom_terminal_autogen/mocs_compilation.cpp	a021ba92448fabb8
+52	208	7768883985744120	C:/Users/vmnit/Desktop/custom_terminal/build/custom_terminal_autogen/timestamp	a021ba92448fabb8
+52	208	7768883985744120	C:/Users/vmnit/Desktop/custom_terminal/build/custom_terminal_autogen/mocs_compilation.cpp	a021ba92448fabb8

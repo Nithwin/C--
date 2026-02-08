@@ -1,0 +1,3 @@
+C:/Users/vmnit/Desktop/Cpp_next_lvl/github_user_fetch/build/CMakeFiles/github_user_fetch.dir
+C:/Users/vmnit/Desktop/Cpp_next_lvl/github_user_fetch/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/vmnit/Desktop/Cpp_next_lvl/github_user_fetch/build/CMakeFiles/ZERO_CHECK.dir

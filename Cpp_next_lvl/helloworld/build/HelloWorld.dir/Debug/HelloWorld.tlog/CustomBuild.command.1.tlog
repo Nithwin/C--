@@ -1,0 +1,10 @@
+^C:\USERS\VMNIT\DESKTOP\CPP_NEXT_LVL\HELLOWORLD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/vmnit/Desktop/Cpp_next_lvl/helloworld -BC:/Users/vmnit/Desktop/Cpp_next_lvl/helloworld/build --check-stamp-file C:/Users/vmnit/Desktop/Cpp_next_lvl/helloworld/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

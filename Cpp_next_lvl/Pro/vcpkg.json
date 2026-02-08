@@ -1,0 +1,7 @@
+{
+  "dependencies": [
+    "curlcpp",
+    "fmt",
+    "cpr"
+  ]
+}

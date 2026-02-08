@@ -1,0 +1,3 @@
+C:/Users/vmnit/Desktop/Cpp_next_lvl/hello/build/CMakeFiles/hello.dir
+C:/Users/vmnit/Desktop/Cpp_next_lvl/hello/build/CMakeFiles/edit_cache.dir
+C:/Users/vmnit/Desktop/Cpp_next_lvl/hello/build/CMakeFiles/rebuild_cache.dir

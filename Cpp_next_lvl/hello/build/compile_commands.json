@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/vmnit/Desktop/Cpp_next_lvl/hello/build",
+  "command": "C:\\mingw64\\bin\\g++.exe -DFMT_SHARED @CMakeFiles/hello.dir/includes_CXX.rsp -g -std=gnu++23 -o CMakeFiles\\hello.dir\\main.cpp.obj -c C:\\Users\\vmnit\\Desktop\\Cpp_next_lvl\\hello\\main.cpp",
+  "file": "C:/Users/vmnit/Desktop/Cpp_next_lvl/hello/main.cpp",
+  "output": "CMakeFiles/hello.dir/main.cpp.obj"
+}
+]
